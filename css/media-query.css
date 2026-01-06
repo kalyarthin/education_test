@@ -56,6 +56,20 @@ padding: 0 2.5rem;
 .teacher .card-container{
     flex-direction: column;
 }
+.course .box-container{
+    width: 100%;
+}
+.contact .row{
+    flex-flow: column;
+}
+.contact .row .image img{
+    height: 50vh;
+    width: 90vw;
+}
+.contact .row .form-container{
+    width: 90%;
+    padding: 0;
+}
 
 
 
